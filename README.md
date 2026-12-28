@@ -2,7 +2,7 @@
 
 Select text in the Claude Code prompt with the keyboard, then type over it. Like in any text editor.
 
-<a href="assets/demo.mp4"><img src="assets/demo.gif" width="800" alt="Selecting, replacing, copying and cutting text in the Claude Code prompt, with the keys shown below"></a>
+<img src="assets/demo.gif" width="800" alt="Selecting, replacing, copying and cutting text in the Claude Code prompt, with the keys shown below">
 
 ## Install
 
