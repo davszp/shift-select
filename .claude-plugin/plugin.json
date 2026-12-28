@@ -1,0 +1,18 @@
+{
+  "name": "shift-select",
+  "version": "0.3.0",
+  "description": "Select text in the Claude Code prompt with the keyboard, then type over it, copy it or cut it",
+  "author": { "name": "davszp", "url": "https://github.com/davszp" },
+  "homepage": "https://github.com/davszp/shift-select",
+  "repository": "https://github.com/davszp/shift-select",
+  "license": "MIT",
+  "keywords": ["prompt", "selection", "keyboard", "editing"],
+  "userConfig": {
+    "wrap": {
+      "type": "boolean",
+      "title": "Wrap the selection",
+      "description": "Typing ` ( [ or { over a selection puts it around the text instead of replacing it",
+      "default": false
+    }
+  }
+}

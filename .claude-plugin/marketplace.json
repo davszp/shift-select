@@ -1,0 +1,11 @@
+{
+  "name": "shift-select",
+  "owner": { "name": "davszp" },
+  "plugins": [
+    {
+      "name": "shift-select",
+      "source": "./",
+      "description": "Select text in the Claude Code prompt with the keyboard, then type over it, copy it or cut it"
+    }
+  ]
+}
